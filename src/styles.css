@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Instrument+Serif&display=swap');
 @import 'tailwindcss';
 @plugin '@tailwindcss/typography';
 
@@ -345,3 +345,113 @@ a {
     color: var(--foreground);
   }
 }
+
+/* CUSTOM THEME FOR MY ROUNDTABLE */
+
+/* ---------------------------------------------------------------------------------------------------------------------------- */
+
+
+:root {
+  color-scheme: light;
+  --background: #FAF8F3;
+  --foreground: #22362C;
+  --card: #FFFEFB;
+  --card-foreground: #22362C;
+  --popover: #FFFEFB;
+  --popover-foreground: #22362C;
+  --primary: #25553E;
+  --primary-foreground: #FFFFFF;
+  --primary-hover: #1E4935;
+  --primary-active: #173D2B;
+  --secondary: #EEEDE5;
+  --secondary-foreground: #22362C;
+  --accent: #E5EFE5;
+  --accent-foreground: #214430;
+  --muted: #F1F0E9;
+  --muted-foreground: #526058;
+  --border: #D8D5C9;
+  --input: #798478;
+  --ring: #28724D;
+  --success: #E5F2E8;
+  --success-foreground: #245332;
+  --warning: #FFF0CC;
+  --warning-foreground: #714400;
+  --error-surface: #FBEAE6;
+  --error-foreground: #862E29;
+  --destructive: #A2342C;
+  --destructive-foreground: #FFFFFF;
+  --destructive-hover: #892A24;
+  --destructive-active: #74221D;
+  --disabled: #E9E7DF;
+  --disabled-foreground: #58635B;
+  --radius: 0.5rem;
+  --rt-heading: 'Instrument Serif', Georgia, serif;
+  --rt-sans: 'Geist', system-ui, sans-serif;
+}
+.dark {
+  color-scheme: dark;
+  --background: #171E19;
+  --foreground: #EEF4ED;
+  --card: #202A23;
+  --card-foreground: #EEF4ED;
+  --popover: #263129;
+  --popover-foreground: #EEF4ED;
+  --primary: #A8D7BA;
+  --primary-foreground: #14271B;
+  --primary-hover: #B9E5C9;
+  --primary-active: #96C6A9;
+  --secondary: #2C3930;
+  --secondary-foreground: #EEF4ED;
+  --accent: #35483A;
+  --accent-foreground: #EEF4ED;
+  --muted: #2A342D;
+  --muted-foreground: #BECAC1;
+  --border: #48574C;
+  --input: #899C8F;
+  --ring: #94D4AC;
+  --success: #223E2C;
+  --success-foreground: #BAE4C3;
+  --warning: #40331C;
+  --warning-foreground: #FFDA8F;
+  --error-surface: #432B2A;
+  --error-foreground: #FFC0B8;
+  --destructive: #FFACA4;
+  --destructive-foreground: #341B19;
+  --destructive-hover: #FFC0B8;
+  --destructive-active: #F39D94;
+  --disabled: #313B33;
+  --disabled-foreground: #B7C3B9;
+}
+@theme inline {
+  --font-sans: var(--rt-sans);
+  --font-display: var(--rt-heading);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-active: var(--primary-active);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-error-surface: var(--error-surface);
+  --color-error-foreground: var(--error-foreground);
+  --color-destructive-hover: var(--destructive-hover);
+  --color-destructive-active: var(--destructive-active);
+  --color-disabled: var(--disabled);
+  --color-disabled-foreground: var(--disabled-foreground);
+}
+/* Override the starter's unlayered body gradients and typography. */
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font: 400 1rem/1.5 var(--rt-sans);
+}
+body::before, body::after { content: none; }
+.display-title, .rt-title { font: 400 2rem/1.125 var(--rt-heading); }
+.rt-section { font: 600 1.125rem/1.35 var(--rt-sans); }
+.rt-label { font: 600 0.875rem/1.4 var(--rt-sans); }
+.rt-help { font: 400 0.875rem/1.45 var(--rt-sans); color: var(--muted-foreground); }
+.rt-money { font-variant-numeric: lining-nums tabular-nums; }
+.rt-total { font: 600 2.25rem/1.15 var(--rt-sans); font-variant-numeric: lining-nums tabular-nums; }
+a { color: var(--primary); text-decoration-color: currentColor; }
+a:hover { color: var(--primary-hover); }
+
+/* ------------------------------------------------------------------------------------------------------------------------------- */
